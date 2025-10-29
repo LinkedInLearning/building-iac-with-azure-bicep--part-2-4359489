@@ -12,7 +12,7 @@ $subscriptionId=$(az account show --query id -o tsv)
 $appName="GitHub-BicepTest-Actions"
 $RBACRole="Contributor"
 
-# Create AAD App and Service Principal and assign RBAC Role
+# Create AAD App and Service Principal and assign RBAC Role for new project
 az ad sp create-for-rbac --name $appName `
     --role $RBACRole `
     --scopes /subscriptions/$subscriptionId `
